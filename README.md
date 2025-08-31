@@ -22,4 +22,4 @@ All fonts are declared at `src/fonts/main.h`.
 
 ## Authors
 
-* Turbodt [@tubodt](https://github.com/tubodt).
+* Turbodt [@turbodt](https://github.com/turbodt).
